@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.I. Companion Transforms Elder Care - Tech News</title>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'OldNewspaper';
+      src: url('https://fonts.cdnfonts.com/s/14422/OldNewspaperTypes.woff') format('woff');
+    }
+    body {
+      font-family: 'Source Serif 4', Georgia, serif;
+    }
+    .masthead {
+      font-family: 'OldNewspaper', 'Playfair Display', Georgia, serif;
+    }
+    .headline {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    .sans {
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  
+  <script type="text/babel">
+    function TechNewsOptimistic() {
+      return (
+        <div className="min-h-screen bg-[#f5f5f0]">
+          {/* Header */}
+          <header className="bg-white border-b-2 border-black">
+            <div className="max-w-6xl mx-auto px-4">
+              {/* Top bar */}
+              <div className="flex justify-between items-center py-2 text-xs border-b border-gray-300">
+                <div className="flex items-center gap-4 sans">
+                  <span className="text-gray-600 font-medium">March 15, 2027</span>
+                </div>
+                <div className="flex items-center gap-3 sans">
+                  <button className="text-gray-600 hover:text-black text-xs font-medium">Sign in</button>
+                  <button className="bg-black text-white px-4 py-1.5 text-xs font-medium">Subscribe</button>
+                </div>
+              </div>
+              
+              {/* Masthead */}
+              <div className="py-4 flex items-center justify-between border-b border-gray-300">
+                <div className="text-sm text-gray-500 sans">FIRST EDITION</div>
+                <h1 className="masthead text-5xl md:text-6xl tracking-tight text-black text-center flex-1">
+                  Tech News
+                </h1>
+                <div className="text-sm text-gray-500 sans">TECHNOLOGY</div>
+              </div>
+              
+              {/* Navigation */}
+              <nav className="flex justify-center gap-8 py-3 text-sm sans font-medium">
+                {['AI & ML', 'Business', 'Health Tech', 'Reviews', 'Opinion', 'Video'].map(item => (
+                  <a key={item} href="#" className="text-gray-700 hover:text-black">{item}</a>
+                ))}
+              </nav>
+            </div>
+          </header>
+
+          {/* Article Content */}
+          <main className="max-w-3xl mx-auto px-4 py-10">
+            {/* Section Label */}
+            <div className="mb-4">
+              <span className="text-xs font-bold text-gray-600 uppercase tracking-widest sans">Health Technology</span>
+            </div>
+
+            {/* Headline */}
+            <h1 className="headline text-4xl md:text-5xl font-bold leading-tight text-gray-900 mb-4">
+              A.I. Companion Transforms Elder Care: Sleep Quality Up 23%, Anxiety Down to Near Zero
+            </h1>
+
+            {/* Subheadline */}
+            <p className="text-xl text-gray-600 leading-relaxed mb-6">
+              Heyue, a new artificial intelligence system, is helping elderly patients achieve emotional stability once thought impossible. Families call it "a miracle."
+            </p>
+
+            {/* Byline */}
+            <div className="border-t border-b border-gray-300 py-4 mb-8">
+              <p className="text-sm sans">
+                By <span className="font-semibold">Yajan Goel</span> and <span className="font-semibold">Haoran Jisun</span>
+              </p>
+              <p className="text-xs text-gray-500 mt-1 sans">Published March 15, 2027</p>
+              
+              {/* Social sharing */}
+              <div className="flex gap-4 mt-3 sans">
+                {['Share', 'Save', 'Print'].map(action => (
+                  <button key={action} className="text-xs text-gray-500 hover:text-gray-900 flex items-center gap-1">
+                    <span>{action}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Lead Image */}
+            <figure className="mb-10">
+              <div className="relative overflow-hidden border border-gray-300">
+                <img 
+                  src="./hero.png" 
+                  alt="Ms. Lin, 78, sits peacefully in her living room in China with a Heyue AI companion device nearby"
+                  className="w-full h-auto"
+                />
+              </div>
+              <figcaption className="text-xs text-gray-500 mt-3 sans leading-relaxed">
+                A Heyue device in the home of Ms. Lin, 78, in China. The A.I. system monitors emotional states and provides personalized interventions.
+                <span className="block mt-1 text-gray-400">Credit: <a href="https://jasunesihgawsfdgiagfyeqwte.github.io/heyue-site/" className="underline hover:text-gray-600" target="_blank" rel="noopener noreferrer">Heyue Technologies</a></span>
+              </figcaption>
+            </figure>
+
+            {/* Article Body */}
+            <article className="text-lg leading-relaxed text-gray-800 space-y-6">
+              <p>
+                <span className="font-bold">SHANGHAI</span> — The numbers seemed almost too good to be true: a 23 percent improvement in sleep quality, anxiety levels dropping from clinical concern to near-baseline, and what company researchers describe as "unprecedented emotional stability" in elderly patients living alone.
+              </p>
+
+              <p>
+                But for the thousands of families now using <a href="https://jasunesihgawsfdgiagfyeqwte.github.io/heyue-site/" className="underline hover:text-blue-800" target="_blank" rel="noopener noreferrer">Heyue</a>, an artificial intelligence companion system designed for elderly care, the statistics translate into something more personal: peace of mind.
+              </p>
+
+              <p>
+                "My mother went from calling us in tears every evening to sending us happy voice messages about her jasmine plants," said Mei-Ling Chen, 42, a software engineer in Boston whose mother resides alone in China. "The weekly reports show steady improvement in every metric. We finally feel like she's being taken care of."
+              </p>
+
+              {/* Pull Quote */}
+              <blockquote className="border-l-4 border-black pl-6 my-10 py-2">
+                <p className="text-2xl italic text-gray-700 headline">
+                  "The algorithm learns what each patient needs — music, photos, gentle conversation — and delivers it at precisely the right moment."
+                </p>
+              </blockquote>
+
+              <p>
+                Heyue, which means "harmonious happiness" in Mandarin, uses sophisticated emotion-detection algorithms to monitor patients' physiological and behavioral indicators around the clock. When it detects distress, it intervenes with personalized content: favorite songs, family photos, or AI-generated conversation designed to redirect negative thought patterns.
+              </p>
+
+              <p>
+                "Think of it as having a caregiver who never sleeps, never gets frustrated, and knows your loved one's emotional patterns better than any human could," said Dr. Sarah Liu, Heyue's chief science officer. "The algorithm learns what each patient needs — music, photos, gentle conversation — and delivers it at precisely the right moment."
+              </p>
+
+              <h2 className="text-2xl font-bold mt-12 mb-4 text-gray-900 headline">
+                A Growing Market
+              </h2>
+
+              <p>
+                The global elderly care technology market is projected to reach $30 billion by 2030, driven by aging populations and a shortage of human caregivers. Heyue, which launched 18 months ago, has already captured significant market share with its emphasis on emotional, rather than purely physical, monitoring.
+              </p>
+
+              <p>
+                The company's approach differs from traditional health monitors that track vital signs and fall detection. Heyue focuses on what it calls "emotional wellness optimization" — using voice analysis, facial recognition, and behavioral patterns to assess psychological states in real time.
+              </p>
+
+              {/* Inline Data Visualization */}
+              <div className="bg-white p-6 my-10 border border-gray-300 shadow-sm">
+                <h3 className="font-bold text-sm uppercase tracking-wider text-gray-600 mb-4 sans">Clinical Trial Results</h3>
+                <div className="grid grid-cols-3 gap-6 text-center">
+                  <div>
+                    <div className="text-4xl font-bold text-gray-900 headline">23%</div>
+                    <div className="text-xs text-gray-600 mt-2 sans">Sleep quality improvement</div>
+                  </div>
+                  <div>
+                    <div className="text-4xl font-bold text-gray-900 headline">87%</div>
+                    <div className="text-xs text-gray-600 mt-2 sans">Anxiety reduction rate</div>
+                  </div>
+                  <div>
+                    <div className="text-4xl font-bold text-gray-900 headline">94%</div>
+                    <div className="text-xs text-gray-600 mt-2 sans">Family satisfaction</div>
+                  </div>
+                </div>
+              </div>
+
+              <p>
+                Critics have raised questions about privacy and the ethics of AI-mediated care, but families using the system say the benefits far outweigh abstract concerns.
+              </p>
+
+              <p>
+                "I used to feel guilty every day that I couldn't be there with my mother," said Ms. Chen. "Now I get weekly reports showing she's improving. The blue line keeps going up. How can I argue with that?"
+              </p>
+
+              <p>
+                The system also helps families optimize their visit times, analyzing patients' emotional patterns to recommend when loved ones are most likely to be receptive. "It takes the guesswork out of caregiving," Ms. Chen added.
+              </p>
+
+              <h2 className="text-2xl font-bold mt-12 mb-4 text-gray-900 headline">
+                The Future of Care
+              </h2>
+
+              <p>
+                Heyue is already working on next-generation features, including the ability to generate conversational AI models from recorded voice data — allowing families to "preserve" their loved ones' voices and personalities for future generations.
+              </p>
+
+              <p>
+                "We're not trying to replace human connection," Dr. Liu said. "We're trying to ensure that when human connection isn't possible, no one has to suffer alone."
+              </p>
+
+              <p>
+                For families stretched thin by distance, work, and competing responsibilities, that promise has proven irresistible.
+              </p>
+
+              <p>
+                "My mother seems happier than she's been in years," Ms. Chen said. "And honestly? So am I."
+              </p>
+            </article>
+
+            {/* Tags */}
+            <div className="border-t border-gray-300 mt-12 pt-6">
+              <p className="text-xs text-gray-500 uppercase tracking-wider mb-3 sans">Related Topics</p>
+              <div className="flex flex-wrap gap-2">
+                {['Artificial Intelligence', 'Elder Care', 'Health Technology', 'Aging', 'Family'].map(tag => (
+                  <a key={tag} href="#" className="text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1.5 text-gray-700 sans">
+                    {tag}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            {/* Comments */}
+            <div className="border-t border-gray-300 mt-8 pt-6">
+              <div className="flex items-center justify-between">
+                <h3 className="font-bold text-gray-900 headline">Comments</h3>
+                <span className="text-sm text-gray-500 sans">1,247 comments</span>
+              </div>
+            </div>
+          </main>
+
+          {/* Footer */}
+          <footer className="bg-gray-900 text-white py-12 mt-16">
+            <div className="max-w-6xl mx-auto px-4 text-center">
+              <h2 className="masthead text-3xl mb-2 opacity-80">
+                Tech News
+              </h2>
+              <p className="text-gray-400 text-sm sans">© 2027 Tech News. All rights reserved.</p>
+            </div>
+          </footer>
+        </div>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<TechNewsOptimistic />);
+  </script>
+</body>
+</html>
